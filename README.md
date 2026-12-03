@@ -1,26 +1,10 @@
 <h1 align="center">
-  Hi 👋, I'm Vinayak Gore
+  Hey 👋, I'm Vinayak Gore
 </h1>
 
 <h3 align="center">
   Design Engineer • Frontend Developer • Creator Of Venumity
 </h3>
-
-<!-- Daily Quote -->
-<p align="center">
-  <img
-    width="750"
-    src="./daily-quote.svg"
-    alt="Daily inspirational quote"
-  />
-</p>
-
-<!-- Star this profile CTA -->
-<p align="center" style="padding: 50px 0;">
-  <a href="https://github.com/thevinayakgore?tab=repositories">
-    <img src="https://img.shields.io/badge/⭐%20If%20you%20find%20my%20work%20useful,%20please%20Star%20my%20repos!-1a1a2e?style=for-the-badge&logo=github&logoColor=0085ff" alt="Star Repos" height="40" style="border-radius: 6px;" />
-  </a>
-</p>
 
 ---
 
@@ -44,17 +28,17 @@
   <img height="35" style="border-radius: 6px;" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&logoSize=auto" />
 </p>
 
+<!-- Star this profile CTA -->
+<p align="center" style="padding: 50px 0;">
+  <a href="https://github.com/thevinayakgore?tab=repositories">
+    <img src="https://img.shields.io/badge/⭐%20If%20you%20find%20my%20any%20work%20useful,%20please%20Star%20my%20repos!-1a1a2e?style=for-the-badge&logo=github&logoColor=0085ff" alt="Star Repos" height="40" style="border-radius: 6px;" />
+  </a>
+</p>
+
 ---
 
 <table>
   <tr>
-    <td width="50%">
-      <p align="center">
-        <a href="https://www.venumity.com" target="_blank">
-          <img src="./venumity.webp" width="100%" style="border-radius: 10px;" alt="Venumity" />
-        </a>
-      </p>
-    </td>
     <td width="50%">
       <p align="center">
         <a href="https://ui.venumity.com" target="_blank">
@@ -62,8 +46,22 @@
         </a>
       </p>
     </td>
+    <td width="50%">
+      <p align="center">
+        <a href="https://dev.venumity.com" target="_blank">
+          <img src="./dev.webp" width="100%" style="border-radius: 10px;" alt="Venumity Dev" />
+        </a>
+      </p>
+    </td>
   </tr>
   <tr>
+    <td width="50%">
+      <p align="center">
+        <a href="https://tools.venumity.com" target="_blank">
+          <img src="./tools.webp" width="100%" style="border-radius: 10px;" alt="Venumity Tools" />
+        </a>
+      </p>
+    </td>
     <td width="50%">
       <p align="center">
         <a href="https://thevinayakgore.venumity.com" target="_blank">
@@ -71,15 +69,19 @@
         </a>
       </p>
     </td>
-    <td width="50%">
-      <p align="center">
-        <a href="https://recallcard.pages.dev" target="_blank">
-          <img src="./recallcard.webp" width="100%" style="border-radius: 10px;" alt="RecallCard" />
-        </a>
-      </p>
-    </td>
   </tr>
 </table>
+
+---
+
+<!-- Daily Quote -->
+<p align="center">
+  <img
+    width="750"
+    src="./daily-quote.svg"
+    alt="Daily inspirational quote"
+  />
+</p>
 
 <p align="center" style="padding: 50px;">
   <a href="https://www.linkedin.com/in/thevinayakgore" target="_blank">
@@ -116,5 +118,5 @@
 
 <!-- Footer Wave -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0085ff&height=150&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0085ff&height=300&section=footer" />
 </p>
