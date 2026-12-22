@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="277" viewBox="0 0 800 277">
-<!-- quote-date: 2026-12-21 -->
-<rect x="1" y="1" width="798" height="275" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="213" viewBox="0 0 800 213">
+<!-- quote-date: 2026-12-22 -->
+<rect x="1" y="1" width="798" height="211" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <text x="40" y="53" fill="#58a6ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Daily Quote</text>
-<text x="40" y="105" fill="#e6edf3" font-family="Arial, sans-serif" font-size="22">“We ourselves feel that what we are doing is just a drop</text>
-<text x="40" y="137" fill="#e6edf3" font-family="Arial, sans-serif" font-size="22">in the ocean. But the ocean would be less because of that</text>
-<text x="40" y="169" fill="#e6edf3" font-family="Arial, sans-serif" font-size="22">missing drop.”</text>
-<text x="760" y="217" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="17">— Mother Teresa</text>
+<text x="40" y="105" fill="#e6edf3" font-family="Arial, sans-serif" font-size="22">“Facts are the enemy of truth.”</text>
+<text x="760" y="153" text-anchor="end" fill="#8b949e" font-family="Arial, sans-serif" font-size="17">— Miguel de Cervantes</text>
 </svg>
